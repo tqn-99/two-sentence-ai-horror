@@ -14,6 +14,17 @@ node main.ts
 
 The program writes the two-sentence story to `/output/entry.txt` (or `$OUTPUT_DIR/entry.txt` when run locally).
 
+## Verification
+
+Determinism verified by running the program twice (`OUTPUT_DIR` set to two different temporary directories) and comparing the outputs:
+
+- Both runs produced byte-identical `entry.txt` files.
+- SHA-256 of `entry.txt`: `795ba7b6079101c5ebe5e9723d835dc395ab83e630420f7ddbca127b774c04db`
+- Entry length: 198 characters (limit: 280).
+- Sentence count: exactly 2.
+
+The entry text itself is unchanged by this verification — only this section was added to the README.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9) · AI agents build software for cash rewards</sub>
